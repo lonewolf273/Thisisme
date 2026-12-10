@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hari Rama Chandran A’s portfolio in security operations, AWS IAM, and DevSecOps.">
+<title>Hari Rama Chandran A | Cybersecurity Portfolio</title>
+<style>
+:root {
+  color-scheme: dark;
+  --background: #10171d;
+  --surface: #19252d;
+  --line: #354953;
+  --text: #f4f6f4;
+  --muted: #c1cdd0;
+  --accent: #a4ebcf;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--text); font: 1rem/1.65 system-ui, sans-serif; }
+a { color: var(--accent); text-underline-offset: .24em; }
+a:hover { color: white; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.wrap { width: min(70rem, 100% - 2rem); margin-inline: auto; }
+header { border-bottom: 1px solid var(--line); }
+nav, footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: 1rem; padding-block: 1rem; }
+nav div, .links { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; }
+nav > a { font-weight: 700; color: var(--text); }
+nav a { text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { line-height: 1.08; letter-spacing: -.035em; }
+h1 { font-size: clamp(2.5rem, 7vw, 5.1rem); max-width: 13ch; }
+h2 { font-size: clamp(1.85rem, 4vw, 3rem); }
+h3 { font-size: 1.45rem; }
+p { color: var(--muted); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(12rem, 20rem); align-items: center; gap: clamp(2rem, 6vw, 6rem); padding-block: clamp(3rem, 10vw, 7rem); }
+.hero-copy { display: grid; gap: 1rem; }
+.strap { color: var(--accent); font-weight: 650; }
+.intro { max-width: 50ch; font-size: 1.12rem; }
+.button { display: inline-flex; width: fit-content; align-items: center; padding: .55rem .95rem; color: var(--background); background: var(--accent); border-radius: .4rem; font-weight: 700; text-decoration: none; }
+.button:hover { color: var(--background); background: white; }
+.hero .links { align-items: center; }
+.portrait { position: relative; aspect-ratio: 1 / 1; display: grid; place-items: center; overflow: hidden; border-radius: 50%; border: 1px solid var(--line); background: radial-gradient(circle at 28% 20%, #345953, #172731 74%); color: var(--accent); font-size: clamp(2rem, 6vw, 4rem); }
+.portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+section { margin-bottom: 4rem; scroll-margin-top: 1rem; }
+section > h2 { margin-bottom: 1.4rem; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: .85rem; padding: clamp(1.15rem, 3vw, 2rem); display: grid; gap: .85rem; align-content: start; }
+.feature { display: grid; grid-template-columns: 1fr 1.2fr; gap: 1.5rem; align-items: center; margin-bottom: 1.25rem; }
+.feature > div { display: grid; gap: .85rem; }
+figure img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: .55rem; }
+figcaption { margin-top: .45rem; color: var(--muted); font-size: .88rem; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.evidence { margin-block: 1.25rem; }
+.evidence img { max-height: 25rem; object-fit: contain; background: #111920; }
+.about { border-top: 1px solid var(--line); padding-top: 2rem; }
+.about p + p { margin-top: .7rem; }
+footer { border-top: 1px solid var(--line); }
+@media (max-width: 44rem) {
+  .hero, .feature, .grid { grid-template-columns: 1fr; }
+  .portrait { grid-row: 1; width: min(48vw, 12rem); }
+  section { margin-bottom: 3rem; }
+}
+</style>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Primary navigation">
+    <a href="./">Hari Rama Chandran A</a>
+    <div><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  </nav>
+</header>
+<main class="wrap">
+  <div class="hero">
+    <div class="hero-copy">
+      <p class="strap">Security Operations · AWS IAM · DevSecOps</p>
+      <h1>Hari Rama Chandran A</h1>
+      <p class="intro">I build labs for investigating security alerts, troubleshooting cloud access, and adding security checks to application releases.</p>
+      <p>Karur, Tamil Nadu · Open to relocation</p>
+      <div class="links">
+        <a class="button" href="#projects">Explore projects</a>
+        <a href="https://github.com/lonewolf273">GitHub</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <span aria-hidden="true">HR</span>
+      <!-- Add the approved portrait as assets/portrait.jpg, then insert an img element here. -->
+    </div>
+  </div>
+  <section id="projects">
+    <h2>Featured projects</h2>
+    <article class="card feature">
+      <div>
+        <p class="strap">Security operations</p>
+        <h3>AI SOC Assistant</h3>
+        <p>Built a Python lab that correlates SSH and web log events, scores alerts, and maps detections to MITRE ATT&amp;CK. A sample SSH investigation flags a successful login following repeated failures.</p>
+        <p>Python · Streamlit · Ollama</p>
+        <div class="links"><a href="https://github.com/lonewolf273/ai-soc-assistant">AI SOC Assistant repository</a></div>
+      </div>
+      <figure>
+        <img src="https://raw.githubusercontent.com/lonewolf273/ai-soc-assistant/main/screenshots/dashboard.png" alt="Screenshot of the AI SOC Assistant Streamlit dashboard" loading="lazy">
+        <figcaption>AI SOC Assistant dashboard during a lab analysis.</figcaption>
+      </figure>
+    </article>
+    <div class="grid">
+      <article class="card">
+        <p class="strap">Cloud security</p>
+        <h3>AWS IAM Security Lab</h3>
+        <p>Traced an AccessDenied event in CloudTrail and verified that a scoped fix let the role list its own inline policies while access to the IAM user list remained denied. A separate demo flagged three of four synthetic events.</p>
+        <div class="links"><a href="https://github.com/lonewolf273/aws-iam-security-lab">IAM lab repository</a><a href="https://github.com/lonewolf273/aws-iam-security-lab/blob/master/docs/iam-access-denied-investigation.md">Read the investigation</a></div>
+      </article>
+      <article class="card">
+        <p class="strap">Secure delivery</p>
+        <h3>SecureOps Release Lab</h3>
+        <p>Built a FastAPI lab with testing, security checks, monitoring, and incident handling. Demonstrated a Bandit finding failing the CI gate, followed by a passing run after remediation.</p>
+        <div class="links"><a href="https://github.com/lonewolf273/secureops-release-lab">SecureOps repository</a><a href="https://github.com/lonewolf273/secureops-release-lab/actions/runs/48602199254">View the passing CI run</a></div>
+      </article>
+    </div>
+    <figure class="card evidence">
+      <img src="https://raw.githubusercontent.com/lonewolf273/ai-soc-assistant/main/screenshots/mitre.png" alt="MITRE ATT&CK mapping view from the AI SOC Assistant lab" loading="lazy">
+      <figcaption>MITRE ATT&amp;CK mapping in AI SOC Assistant.</figcaption>
+    </figure>
+  </section>
+  <section class="about" id="about">
+    <h2>About me</h2>
+    <p>I’m a 2025 B.Tech Computer Science and Business Systems graduate from K.S. Rangasamy College of Technology. I earned the Google Cybersecurity Professional Certificate and am pursuing entry-level roles in security operations, cloud operations, and IT infrastructure.</p>
+    <p><a href="https://github.com/lonewolf273/cybersecurity-practical-labs">Cybersecurity practical labs</a> · <a href="https://ieeexplore.ieee.org/document/10893905">IEEE research publication</a></p>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <p>Hari Rama Chandran A</p>
+    <div class="links"><a href="https://www.linkedin.com/in/hari-rama-chandran-a-b3b1b3240/">Contact on LinkedIn</a><a href="https://github.com/lonewolf273">GitHub profile</a></div>
+  </div>
+</footer>
+</body>
+</html>
