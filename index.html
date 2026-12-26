@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1016">
+  <meta name="description" content="Hari Rama Chandran A’s portfolio featuring SOC alert triage, AWS IAM investigation, and DevSecOps projects.">
+  <title>Hari Rama Chandran A | Cybersecurity Portfolio</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Hari Rama Chandran A, top"><span class="brand-mark" aria-hidden="true">H</span><span>Hari Rama Chandran A</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Projects</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero container" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Cybersecurity portfolio</p>
+        <h1 id="hero-title">Hari Rama<br>Chandran A<span class="accent">.</span></h1>
+        <p class="hero-intro">I build tools for security alert triage, investigate AWS access issues, and automate security checks in CI.</p>
+        <div class="actions">
+          <a class="button primary" href="#work">Explore projects</a>
+          <a class="button secondary" href="https://github.com/lonewolf273">GitHub profile</a>
+        </div>
+        <p class="hero-location">Karur, Tamil Nadu, India <span aria-hidden="true">/</span> Open to relocation</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img src="assets/network-globe.webp" alt="" width="1120" height="840" fetchpriority="high">
+        <div class="art-grid"></div>
+        <i class="corner top-left"></i><i class="corner top-right"></i><i class="corner bottom-left"></i><i class="corner bottom-right"></i>
+      </div>
+    </section>
+
+    <section class="work section container" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Featured projects</h2>
+        <p>Security operations, cloud IAM, and DevSecOps</p>
+      </div>
+      <div class="project-grid">
+        <article class="project">
+          <div class="project-category"><span class="project-symbol signal-icon" aria-hidden="true"></span> Security operations</div>
+          <h3>AI SOC Assistant</h3>
+          <p>Turns sample SSH and web logs into prioritized alerts through rule-based detection, event correlation, and severity scoring.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>Streamlit</li><li>Ollama</li></ul>
+          <details>
+            <summary>Case study</summary>
+            <p>In the SSH demo, the tool groups failed logins by source IP and flags a later successful login for analyst review. It maps findings to MITRE ATT&amp;CK and can enrich IP reputation with AbuseIPDB. A local Ollama model can summarize the findings.</p>
+          </details>
+          <div class="project-links"><a href="https://github.com/lonewolf273/ai-soc-assistant">View repository<span class="visually-hidden"> for AI SOC Assistant</span></a></div>
+        </article>
+
+        <article class="project">
+          <div class="project-category"><span class="project-symbol cloud-icon" aria-hidden="true"></span> Cloud security</div>
+          <h3>AWS IAM Security Lab</h3>
+          <p>Traces an IAM <code>AccessDenied</code> event in CloudTrail and verifies a fix scoped to a single role.</p>
+          <ul class="tags" aria-label="Technologies"><li>AWS IAM</li><li>CloudTrail</li><li>AWS CLI</li></ul>
+          <details>
+            <summary>Case study</summary>
+            <p>I used CloudTrail to trace the denied request and scoped <code>iam:ListRolePolicies</code> to the affected role. AWS CLI checks confirmed the role could list its own inline policies and still received a denial when listing IAM users. In a separate test, my Python scanner flagged three of four synthetic CloudTrail events.</p>
+          </details>
+          <div class="project-links">
+            <a href="https://github.com/lonewolf273/aws-iam-security-lab">View repository<span class="visually-hidden"> for AWS IAM Security Lab</span></a>
+            <a href="https://github.com/lonewolf273/aws-iam-security-lab/blob/master/docs/iam-access-denied-investigation.md">Investigation</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-category"><span class="project-symbol pipeline-icon" aria-hidden="true"></span> DevSecOps</div>
+          <h3>SecureOps Release Lab</h3>
+          <p>Runs automated tests and security scanning in CI for a FastAPI app, with monitoring and incident handling in the lab.</p>
+          <ul class="tags" aria-label="Technologies"><li>GitHub Actions</li><li>pytest</li><li>Bandit</li></ul>
+          <details>
+            <summary>Case study</summary>
+            <p>I checked that the security gate failed on an intentionally insecure subprocess example and passed after remediation. The project also includes tests for monitoring, incident handling, and security report parsing.</p>
+          </details>
+          <div class="project-links">
+            <a href="https://github.com/lonewolf273/secureops-release-lab">View repository<span class="visually-hidden"> for SecureOps Release Lab</span></a>
+            <a href="https://github.com/lonewolf273/secureops-release-lab/actions/runs/48602199254">Passing CI run</a>
+          </div>
+        </article>
+      </div>
+      <div class="other-work">
+        <h3>Additional work</h3>
+        <a href="https://github.com/lonewolf273/cybersecurity-practical-labs">Cybersecurity Practical Labs</a>
+        <a href="https://github.com/lonewolf273/security-analysis-tool-web">Security Analysis Tool – Web</a>
+      </div>
+    </section>
+
+    <section class="about section container" id="about" aria-labelledby="about-title">
+      <div class="about-grid">
+        <div class="about-copy">
+          <h2 id="about-title">About me</h2>
+          <p>I’m a B.Tech graduate in Computer Science and Business Systems from K.S. Rangasamy College of Technology. I use Python and Linux to work through practical security problems and document how I validated each result.</p>
+          <p>I’m open to entry-level roles in cybersecurity, cloud operations, and IT infrastructure.</p>
+        </div>
+        <div class="credentials">
+          <h3>Education &amp; credentials</h3>
+          <ul>
+            <li><span class="year">2025</span><span>B.Tech in Computer Science and Business Systems</span></li>
+            <li><span class="year">2024</span><span>Google Cybersecurity Professional Certificate</span></li>
+            <li><span class="year">2025</span><a href="https://ieeexplore.ieee.org/document/10893905">IEEE conference paper · Co-author</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact container" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <h2 id="contact-title">Get in touch</h2>
+          <p>For roles, referrals, or questions about my projects, reach me on LinkedIn.</p>
+        </div>
+        <a class="button primary" href="https://www.linkedin.com/in/hari-rama-chandran-a-b3b1b3240/">Connect on LinkedIn</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer container">
+    <p>Hari Rama Chandran A</p>
+    <a href="https://github.com/lonewolf273/Thisisme">Portfolio README</a>
+  </footer>
+</body>
+</html>
